@@ -1,6 +1,6 @@
 # MVP List
 
-about app 
+HereBNB is a full-stack clone of AirBNB, a website where users can rent out and book properties.
 
 ### 1. Hosting on Heroku (0.5 days) 
 ### 2. Splash/User Authentication (2 days)
