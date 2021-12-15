@@ -26,8 +26,8 @@
 | `zip_code`       | string     | not null, indexed              |
 | `pets_allowed`   | boolean    | not null                       |
 | `num_beds`       | integer    | not null                       |
-| created_at       | datetime   | not null                       |
-| updated_at       | datetime   | not null                       |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
 
 ## `bookings`
 |column name       | data type  |  details                       |
@@ -41,6 +41,17 @@
 | `num_children`   | integer    |                                |
 | `num_infants`    | integer    |                                |
 | `num_pets`       | integer    |                                |
-| created_at       | datetime   | not null                       |
-| updated_at       | datetime   | not null                       |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
+
+
+## `wishlist`
+|column name       | data type  |  details                       |
+|---               |---         |---                             |
+| `id`             | integer    | not null, primary key          |
+| `listing_id`     | integer    | not null, foreign_key          |
+| `user_id`        | integer    | not null, foreign_key, unique  |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
+
 
