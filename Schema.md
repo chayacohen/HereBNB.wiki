@@ -24,7 +24,8 @@
 | `city`           | string     | not null, indexed              |
 | `state`          | string     | not null, indexed              |
 | `zip_code`       | string     | not null, indexed              |
-| `num_beds`       | integer    | not null.                      |
+| `pets_allowed`   | boolean    | not null                       |
+| `num_beds`       | integer    | not null                       |
 | created_at       | datetime   | not null                       |
 | updated_at       | datetime   | not null                       |
 
