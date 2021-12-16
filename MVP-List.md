@@ -25,24 +25,34 @@ HereBNB is a full-stack clone of AirBNB, a website where users can rent out and 
 - Bookings can be updated based on availability
 - Bookings can be cancelled 
 
-### 5. Wishlist (2 days) 
+### 5. Map (2 days)
+- Users can view listings from map using markers 
+- Map search powered by google maps API
+- Map pins are updated based on added and deleted listings
+ 
+### 6. Search Bar (2 days)
+- Search bar exists on splash page
+- If searching without specific criteria, a "I'm Flexible" button appears. When clicked, user gets redirected to a new page to view a list of random listings
+- Users can view available homes in a specific location
+- (BONUS) Users can filter based on specific criteria
+
+### 7. Production README (0.5 days)
+
+## Bonus 
+
+### 8. Wishlist (2 days) 
 - Users can add homes to wishlist
 - Users can remove homes from wishlist
 - Users can view all homes on wishlist
 - Users can only access wishlist features if signed in 
- 
-### 6. Search Bar (2 days)
-- Users can view available homes in a specific location
-- (BONUS) Users can filter based on specific criteria
 
-## Bonus 
-### 7. Reviews
+### 9. Reviews
 - Logged in users can leave reviews on home listings
 - All users (logged in or out) can read reviews
 - Review authors can update or delete review 
 - Logged in users can view all authored reviews in profile 
 
-### 8. Notifications
+### 10. Notifications
 - Users can receive notifications based on upcoming travel, auto welcome message, and user activity 
 - Users can mark as read and/or delete notifications 
 - Notifications bell has red dot if there are unread notifications 
