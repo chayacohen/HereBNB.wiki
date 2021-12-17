@@ -13,7 +13,6 @@
 - `POST / api/users`   to sign up a user
 - `PATCH api/users/:id` to edit a user's profile
 - `PATCH api/users/:id/bookings/:id` to edit a booking from user's list of bookings
-- `DELETE / api/users` to delete a user account 
 - `DELETE/ api/users/:id/bookings/:id` to delete a booking from a user's list of bookings
 
 ### `session`
