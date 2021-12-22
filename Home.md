@@ -6,5 +6,5 @@ Welcome to the HereBNB wiki!
 
 [Backend Routes](https://github.com/chayacohen/HereBNB/wiki/Backend-Routes)
 
-[Sample State]()
+[Sample State](https://github.com/chayacohen/HereBNB/wiki/Sample-State)
 
