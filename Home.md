@@ -5,3 +5,6 @@ Welcome to the HereBNB wiki!
 [Schema](https://github.com/chayacohen/HereBNB/wiki/Schema)
 
 [Backend Routes](https://github.com/chayacohen/HereBNB/wiki/Backend-Routes)
+
+[Sample State]()
+
