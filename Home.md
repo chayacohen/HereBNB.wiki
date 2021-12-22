@@ -8,3 +8,5 @@ Welcome to the HereBNB wiki!
 
 [Sample State](https://github.com/chayacohen/HereBNB/wiki/Sample-State)
 
+[Frontend Routes](https://github.com/chayacohen/HereBNB/wiki/Frontend-Routes)
+
