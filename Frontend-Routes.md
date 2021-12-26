@@ -1,3 +1,7 @@
+## Organization for Frontend Components:
+
+## if not logged in: 
+
 /account-settings  -to view account settings, can click on profile
 /users/show/profile -view/edit profile
 /trips -to view list of bookings (bookings index)
