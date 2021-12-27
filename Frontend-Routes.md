@@ -2,7 +2,7 @@
 
 ## if not logged in: 
 
-/account-settings  -to view account settings, can click on profile
+/account-settings  to view account settings, can click on profile
 /users/show/profile -view/edit profile
 /trips -to view list of bookings (bookings index)
 /wishlists -to view wishlists
