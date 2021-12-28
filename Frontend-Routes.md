@@ -1,4 +1,12 @@
 ## Organization for Frontend Components:
+
+- `Root` 
+  - `App` 
+    - `Header`
+    - `NavBar`
+    - `SearchBar` 
+    - [MainComponent]
+    - `Footer`
  
 ## Frontend Routes: 
 
