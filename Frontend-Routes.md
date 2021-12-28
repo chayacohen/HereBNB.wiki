@@ -1,17 +1,72 @@
 ## Organization for Frontend Components:
+ 
+## Frontend Routes: 
 
-## if not logged in: 
+`/` (exact)
+   - `SplashContent`
+      - `Header`
+      - `SearchBar` 
+      - `NavBar`
+          - `ProfileMenu`
+             - `ProfileMenuIndex`
+                - `ProfileMenuIndexItem`
+                - if not logged in, right nav will have "Become a host" button and profile button will have Log In and Sign Up buttons 
+                - if logged in, right nav will have "Switch to hosting" button and profile button will have menu including Trips, Wishlists, 
+                    Manage Listings, Account, and Log Out
 
-`/account-settings`  to view account settings, can click on profile
 
-`/users/show/profile` -view/edit profile
+## if logged in: 
 
-`/trips` -to view list of bookings (bookings index)
+`/account-settings`  
+   - `AccountContent`
+      - `AccountHeader`
+      - `AccountIndex`
+        - `AccountIndexItem`
+      - `ProfileButton`
 
-`/wishlists` -to view wishlists
+`/users/show/:id`
+ - `ProfileContent`
+   - `ProfileHeader`
+   - `ProfileSidebar`
+     - `ProfileSidebarIndex`
+       - `ProfileSidebarIndexItems`
+   - `EditProfileButton`
 
-`/listings` -to view all listings (listing index) randomly ordered 
+`users/edit/:id`
+ - `EditProfileForm`
 
-`/listings/:location` -to view listing index filtered by location
+`/trips` 
+ - `BookingsIndex`
+   - `BookingIndexItem`
 
-`/listings/show/:id` -to view a specific listings
+`/wishlists` 
+  - `WishlistIndex`
+    - `WishlistIndexItem`
+
+`/listings` 
+ - `ListingNavBar`
+   - `ListingLeftNavBarIndex`
+      - `ListingLeftNavBarIndexItem`
+   - `ListingRightNavBarIndex`
+       - `ListingRightNavBarIndexItem`
+ - `ListingIndex`
+   - `ListingIndexItem` 
+
+`/listings/:city` (view listing index filtered by location)
+ - `ListingNavBar`
+   - `ListingLeftNavBarIndex`
+      - `ListingLeftNavBarIndexItem`
+   - `ListingRightNavBarIndex`
+       - `ListingRightNavBarIndexItem`
+ - `FilteredListingIndex` 
+   - `FilteredListingIndexItem`
+
+`/listings/show/:id` (to view a specific listing)
+ - `ListingShow`
+   - `ListingPhotosIndex`
+     - `ListingPhotoIndexItem`
+   - `CheckAvailForm`
+   - `BedroomIndex`
+      - `BedroomIndexItem`
+   - `AmenitiesIndex`
+      - `AmenitiesIndexItem`
