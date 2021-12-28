@@ -70,3 +70,8 @@
       - `BedroomIndexItem`
    - `AmenitiesIndex`
       - `AmenitiesIndexItem`
+
+## Modals 
+
+- Signup (email modal, finish signing up modal (with form))
+- Login (email modal, password modal)
