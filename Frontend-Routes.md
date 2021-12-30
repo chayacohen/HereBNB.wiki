@@ -67,6 +67,7 @@
  - `ListingIndex`
    - `ListingIndexItem` 
 
+
 `/listings/:city` (view listing index filtered by location)
  - `NavBar`
  - `ListingNavBar`
@@ -76,6 +77,7 @@
        - `ListingRightNavBarIndexItem`
  - `FilteredListingIndex` 
    - `FilteredListingIndexItem`
+
 
 `/listings/show/:id` (to view a specific listing)
  - `NavBar`
@@ -87,6 +89,7 @@
       - `BedroomIndexItem`
    - `AmenitiesIndex`
       - `AmenitiesIndexItem`
+   - `Host`
 
 ## Modals 
 
